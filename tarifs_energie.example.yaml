@@ -1,0 +1,10 @@
+# Copiez ce fichier dans votre dossier de configuration sous le nom tarifs_energie.yaml.
+# Prix TTC. Une ligne par changement de prix ; "debut" = date d'effet (AAAA-MM-JJ).
+# Chaque clé (electricite, eau…) correspond à une "cle" déclarée dans configuration.yaml.
+
+electricite:  # prix en €/kWh, abonnement en €/mois
+  - {debut: 2025-02-01, prix: 0.2016, abonnement_mois: 15.65}
+  - {debut: 2025-08-01, prix: 0.1952, abonnement_mois: 19.02}
+
+eau:  # prix moyen en €/m³ (eau potable + assainissement), abonnement compris
+  - {debut: 2025-01-01, prix: 4.30, abonnement_mois: 0}

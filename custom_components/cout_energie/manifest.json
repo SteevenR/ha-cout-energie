@@ -1,0 +1,15 @@
+{
+  "domain": "cout_energie",
+  "name": "Coût énergie (€)",
+  "codeowners": [
+    "@SteevenR"
+  ],
+  "dependencies": [
+    "recorder"
+  ],
+  "documentation": "https://github.com/SteevenR/ha-cout-energie",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/SteevenR/ha-cout-energie/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

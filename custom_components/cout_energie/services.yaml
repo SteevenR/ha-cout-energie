@@ -1,0 +1,3 @@
+recalculer:
+  name: Recalculer les coûts
+  description: Relit tarifs_energie.yaml et recalcule les coûts en euros.
